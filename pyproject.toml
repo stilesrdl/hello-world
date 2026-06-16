@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gmail-important-bot"
+version = "0.1.0"
+description = "A small CLI bot that monitors Gmail and alerts on messages worth reviewing."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "google-api-python-client",
+    "google-auth-httplib2",
+    "google-auth-oauthlib",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
+
+[project.scripts]
+gmail-important-bot = "gmail_important_bot.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

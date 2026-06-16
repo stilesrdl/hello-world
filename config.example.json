@@ -1,0 +1,28 @@
+{
+  "query": "in:inbox newer_than:7d",
+  "poll_seconds": 300,
+  "max_results": 25,
+  "important_threshold": 5,
+  "state_file": ".gmail-important-bot-state.json",
+  "priority_senders": [
+    "boss@example.com",
+    "@important-client.com"
+  ],
+  "keywords": [
+    "urgent",
+    "action required",
+    "deadline",
+    "invoice",
+    "contract",
+    "security",
+    "outage"
+  ],
+  "important_labels": [
+    "IMPORTANT",
+    "STARRED"
+  ],
+  "exclude_senders": [
+    "newsletter@example.com"
+  ],
+  "slack_webhook_url_env": "GMAIL_BOT_SLACK_WEBHOOK_URL"
+}
