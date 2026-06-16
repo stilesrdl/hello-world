@@ -14,11 +14,6 @@ dependencies = [
     "google-auth-oauthlib",
 ]
 
-[project.optional-dependencies]
-dev = [
-    "pytest",
-]
-
 [project.scripts]
 gmail-important-bot = "gmail_important_bot.cli:main"
 
